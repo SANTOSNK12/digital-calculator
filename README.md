@@ -1,4 +1,4 @@
-My First Calculator Project 🚀
+My First Calculator Project 
 
 "HTML5" (https://img.shields.io/badge/HTML5-Structure-orange?logo=html5&logoColor=white)
 "CSS3" (https://img.shields.io/badge/CSS3-Styling-blue?logo=css3&logoColor=white)
@@ -53,14 +53,14 @@ calculator-project/
 - Add more mathematical operations.
 - Make the interface more responsive.
 
-👨‍💻 Author
+## Author
 
 LEONEL AKEMBOM
 
 Software Engineering Student
 Yaounde International Business School (YIBS)
 
-🏷️ Tags
+## Tags
 
 #Calculator #HTML #CSS #JavaScript #WebDevelopment #Frontend #BeginnerProject #LearningToCode
 
